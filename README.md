@@ -5,4 +5,4 @@ This repository contains the lab reports for the subject Artificial Intelligence
 ## Table of Contents
 | Lab No. | Experiment / Topic | Notebook / Report |
 |:---:|---|---|
-| 01 | Introduction to Pandas | [Pandas.ipynb](Lab1/Pandas.ipynb) |
+| 01 | Introduction to Pandas | [Pandas.ipynb](Lab 1/Pandas.ipynb) |
