@@ -7,4 +7,4 @@ This repository contains the laboratory reports and practical exercises for the 
 
 | Lab No. | Experiment / Topic | Notebook / Report |
 |:---:|---|---|
-| 01 | Introduction to Pandas | [View Notebook](Pandas.ipynb) |
+| 01 | Introduction to Pandas | [View Report](Pandas.ipynb) |
