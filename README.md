@@ -7,4 +7,4 @@ This repository contains the laboratory reports for the subject **Artificial Int
 | Lab No. | Experiment / Topic     | Notebook / Report          |
 | :-----: | ---------------------- | -------------------------- |
 |   01    | Introduction to Pandas | [View Report](Lab-1.ipynb) |
-|   01    | Linear Regression      | [View Report](Lab-2.ipynb) |
+|   02    | Linear Regression      | [View Report](Lab-2.ipynb) |
