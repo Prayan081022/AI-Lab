@@ -4,6 +4,6 @@ This repository contains the laboratory reports for the subject **Artificial Int
 
 ## Table of Contents
 
-| Lab No. | Experiment / Topic              | Notebook / Report           |
-| :-----: | ------------------------------- | --------------------------- |
-|   01    | Introduction to Pandas (Part A) | [View Report](Pandas.ipynb) |
+| Lab No. | Experiment / Topic     | Notebook / Report           |
+| :-----: | ---------------------- | --------------------------- |
+|   01    | Introduction to Pandas | [View Report](Pandas.ipynb) |
